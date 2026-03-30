@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Connectify - Profile</title>
+  <link rel="stylesheet" href="profile.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <h2>Connectify</h2>
+    <div class="nav-links">
+      <a href="home.html">Home</a>
+      <button id="logoutBtn">Logout</button>
+    </div>
+  </nav>
+
+  <div class="profile-container">
+    <div class="profile-card">
+      <div class="profile-avatar" id="profileAvatar">A</div>
+      <h2 id="profileName">Aishwarya</h2>
+      <p id="profileBio">Frontend enthusiast ✨</p>
+
+      <div class="profile-stats">
+        <div><strong>12</strong><span>Posts</span></div>
+        <div><strong>148</strong><span>Followers</span></div>
+        <div><strong>132</strong><span>Following</span></div>
+      </div>
+
+      <input type="text" id="bioInput" placeholder="Update your bio" />
+      <button id="saveBioBtn">Save Bio</button>
+    </div>
+
+    <div class="user-posts">
+      <h3>My Posts</h3>
+      <div id="myPostsContainer"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
